@@ -6,22 +6,152 @@
         },
         {
             "text": "What's the best programming language?",
-            "options": ["Python", "JavaScript", "Java", "C++"],
-            "correct": "a"
+            "options": ["JavaScript", "Java", "C++", "Python"],
+            "correct": "d"
         },
         {
             "text": "What's the best database?",
-            "options": ["PostgreSQL", "MySQL", "MongoDB", "SQLite"],
-            "correct": "a"
+            "options": [ "MySQL", "PostgreSQL","MongoDB", "SQLite"],
+            "correct": "b"
         },
         {
             "text": "What's the best front-end framework?",
-            "options": ["React", "Vue", "Angular", "Svelte"],
-            "correct": "a"
+            "options": ["Angular", "Vue", "React", "Svelte"],
+            "correct": "c"
         },
         {
             "text": "What's the best back-end framework?",
-            "options": ["Django", "Express", "Ruby on Rails", "Laravel"],
+            "options": ["Express", "Django", "Ruby on Rails", "Laravel"],
+            "correct": "b"
+        },
+        {
+            "text": "What's the best cloud platform?",
+            "options": ["AWS", "Azure", "Google Cloud", "IBM Cloud"],
             "correct": "a"
+        },
+        {
+            "text": "What's the best version control system?",
+            "options": ["Perforce", "SVN", "Mercurial", "Git"],
+            "correct": "d"
+        },
+        {
+            "text": "What's the best containerization tool?",
+            "options": ["Docker", "Kubernetes", "LXC", "rkt"],
+            "correct": "a"
+        },
+        {
+            "text": "What's the best CI/CD tool?",
+            "options": ["CircleCI", "GitLab CI", "Jenkins", "Travis CI"],
+            "correct": "c"
+        },
+        {
+            "text": "What's the best testing framework?",
+            "options": ["Selenium", "JUnit", "Mocha", "RSpec"],
+            "correct": "b"
+        },
+        {
+            "text": "What's the best IDE?",
+            "options": ["Eclipse", "IntelliJ IDEA", "PyCharm", "Visual Studio Code"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Python function returns the number of items in a list?",
+            "options": ["count()", "range()", "len()", "sum()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Git command shows the status of the working tree and staging area?",
+            "options": ["git status", "git log", "git branch", "git remote"],
+            "correct": "a"
+        },
+        {
+            "text": "Which CSS property sets the foreground text color?",
+            "options": ["background-color", "font-style", "text-align", "color"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL keyword starts a statement that retrieves rows from a table?",
+            "options": ["INSERT", "SELECT", "UPDATE", "DELETE"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTTP status code means Not Found?",
+            "options": ["200", "404", "301", "500"],
+            "correct": "b"
+        },
+        {
+            "text": "Which characters enclose an array in JSON?",
+            "options": ["{ and }", "( and )", "< and >", "[ and ]"],
+            "correct": "d"
+        },
+        {
+            "text": "What is the index of the first item in a Python list?",
+            "options": ["0", "1", "2", "-2"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTML element creates a hyperlink when it has an href attribute?",
+            "options": ["button", "span", "a", "img"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python collection stores values under unique keys?",
+            "options": ["list", "tuple", "set", "dict"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Git command creates a new local copy of an existing repository?",
+            "options": ["git init", "git fetch", "git clone", "git switch"],
+            "correct": "c"
+        },
+        {
+            "text": "Which system resolves domain names to IP addresses?",
+            "options": ["DHCP", "DNS", "HTTP", "SSH"],
+            "correct": "b"
+        },
+        {
+            "text": "What is the result of 3 * 4 + 2 in Python?",
+            "options": ["14", "18", "20", "24"],
+            "correct": "a"
+        },
+        {
+            "text": "Which data structure removes items in first-in, first-out order?",
+            "options": ["Queue", "Stack", "Set", "Tree"],
+            "correct": "a"
+        },
+        {
+            "text": "Which CSS property adds space outside an element's border?",
+            "options": ["padding", "margin", "border-width", "line-height"],
+            "correct": "b"
+        },
+        {
+            "text": "Which SQL clause filters individual rows before grouping?",
+            "options": ["ORDER BY", "GROUP BY", "WHERE", "HAVING"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML attribute provides a text alternative for an image?",
+            "options": ["src", "href", "width", "alt"],
+            "correct": "d"
+        },
+        {
+            "text": "Which of these Python types lets you replace an item by index?",
+            "options": ["str", "tuple", "list", "range"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Git command records staged changes as a new commit?",
+            "options": ["git add", "git push", "git diff", "git commit"],
+            "correct": "d"
+        },
+        {
+            "text": "What is the decimal value of the binary number 1010?",
+            "options": ["10", "8", "12", "14"],
+            "correct": "a"
+        },
+        {
+            "text": "Which symbol starts a single-line comment in Python?",
+            "options": ["//", "#", "--", "/*"],
+            "correct": "b"
         }
 ]

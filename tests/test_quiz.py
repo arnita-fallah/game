@@ -57,7 +57,7 @@ class QuizTests(unittest.TestCase):
     def test_command_line_match_displays_and_saves_leaderboard(self):
         with TemporaryDirectory() as directory:
             project = Path(directory)
-            for filename in ("main.py", "storage.py", "engine.py", "question.json"):
+            for filename in ("main.py", "storage.py", "engine.py", "game_log.py", "question.json"):
                 copyfile(PROJECT_DIR / filename, project / filename)
 
             answers = "Alice\nBob\n" + "\nx\n\nx\n\n" * ROUNDS

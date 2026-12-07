@@ -50,7 +50,7 @@ jobs:
       - name: Package the game files
         run: |
           git archive --format=zip --prefix=quiz-game/ --output=quiz-game.zip \
-            HEAD README.md main.py engine.py storage.py question.json requirements.txt
+            HEAD README.md main.py engine.py storage.py game_log.py question.json requirements.txt
           unzip -t quiz-game.zip
       - uses: actions/upload-artifact@v7
         with:
