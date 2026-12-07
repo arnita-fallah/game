@@ -4,6 +4,7 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 from time import perf_counter
+import game_log
 from engine import Question, Match, ROUNDS, TIME_LIMIT, BONUS, SCORE
 from storage import Leaderboard, QuestionBank
 
@@ -200,24 +201,33 @@ def show_final_results(match):
                 f"[bold green]Winner: {winner}[/bold green]"
             )
         )
+game_log.start()
+
 console.print("[bold cyan]Welcome to the Quiz Game![/bold cyan]\n")
 name1 = input("Enter name for Player 1: ").strip()
 name2 = input("Enter name for Player 2: ").strip()
 match = Match([name1, name2], questions.pick(5))
+game_log.match_started(name1, name2, ROUNDS)
 while not match.is_over():
     question = match.start_round()
-    for index, player in enumerate(match.players):
+    game_log.round_started(match.rounds, question.text)
+    for player in match.players:
         hand_over(player)
         choice, elapsed = ask(player, question, match.rounds)
         match.submit(player, choice, elapsed)
     results = match.results_round()
+    game_log.round_finished(match, results)
     show_round_results(match, results, question)
+
+winner = match.winner()
+score1 = match.score_of(name1)
+score2 = match.score_of(name2)
+game_log.match_finished(name1, score1, name2, score2, winner)
 show_final_results(match)
 
 leaderboard = Leaderboard()
-leaderboard.record(
-    match.winner(), name1, name2, match.score_of(name1), match.score_of(name2)
-)
+leaderboard.record(winner, name1, name2, score1, score2)
+game_log.leaderboard_updated()
 
 table = Table(title="LEADERBOARD")
 table.add_column("Player", style="cyan")
