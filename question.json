@@ -1,0 +1,1157 @@
+[
+        {
+            "text": "What's the best CMS?",
+            "options": ["WordPress", "Joomla", "Drupal", "Wix"],
+            "correct": "a"
+        },
+        {
+            "text": "What's the best programming language?",
+            "options": ["JavaScript", "Java", "C++", "Python"],
+            "correct": "d"
+        },
+        {
+            "text": "What's the best database?",
+            "options": [ "MySQL", "PostgreSQL","MongoDB", "SQLite"],
+            "correct": "b"
+        },
+        {
+            "text": "What's the best front-end framework?",
+            "options": ["Angular", "Vue", "React", "Svelte"],
+            "correct": "c"
+        },
+        {
+            "text": "What's the best back-end framework?",
+            "options": ["Express", "Django", "Ruby on Rails", "Laravel"],
+            "correct": "b"
+        },
+        {
+            "text": "What's the best cloud platform?",
+            "options": ["AWS", "Azure", "Google Cloud", "IBM Cloud"],
+            "correct": "a"
+        },
+        {
+            "text": "What's the best version control system?",
+            "options": ["Perforce", "SVN", "Mercurial", "Git"],
+            "correct": "d"
+        },
+        {
+            "text": "What's the best containerization tool?",
+            "options": ["Docker", "Kubernetes", "LXC", "rkt"],
+            "correct": "a"
+        },
+        {
+            "text": "What's the best CI/CD tool?",
+            "options": ["CircleCI", "GitLab CI", "Jenkins", "Travis CI"],
+            "correct": "c"
+        },
+        {
+            "text": "What's the best testing framework?",
+            "options": ["Selenium", "JUnit", "Mocha", "RSpec"],
+            "correct": "b"
+        },
+        {
+            "text": "What's the best IDE?",
+            "options": ["Eclipse", "IntelliJ IDEA", "PyCharm", "Visual Studio Code"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Python function returns the number of items in a list?",
+            "options": ["count()", "range()", "len()", "sum()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Git command shows the status of the working tree and staging area?",
+            "options": ["git status", "git log", "git branch", "git remote"],
+            "correct": "a"
+        },
+        {
+            "text": "Which CSS property sets the foreground text color?",
+            "options": ["background-color", "font-style", "text-align", "color"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL keyword starts a statement that retrieves rows from a table?",
+            "options": ["INSERT", "SELECT", "UPDATE", "DELETE"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTTP status code means Not Found?",
+            "options": ["200", "404", "301", "500"],
+            "correct": "b"
+        },
+        {
+            "text": "Which characters enclose an array in JSON?",
+            "options": ["{ and }", "( and )", "< and >", "[ and ]"],
+            "correct": "d"
+        },
+        {
+            "text": "What is the index of the first item in a Python list?",
+            "options": ["0", "1", "2", "-2"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTML element creates a hyperlink when it has an href attribute?",
+            "options": ["button", "span", "a", "img"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python collection stores values under unique keys?",
+            "options": ["list", "tuple", "set", "dict"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Git command creates a new local copy of an existing repository?",
+            "options": ["git init", "git fetch", "git clone", "git switch"],
+            "correct": "c"
+        },
+        {
+            "text": "Which system resolves domain names to IP addresses?",
+            "options": ["DHCP", "DNS", "HTTP", "SSH"],
+            "correct": "b"
+        },
+        {
+            "text": "What is the result of 3 * 4 + 2 in Python?",
+            "options": ["14", "18", "20", "24"],
+            "correct": "a"
+        },
+        {
+            "text": "Which data structure removes items in first-in, first-out order?",
+            "options": ["Queue", "Stack", "Set", "Tree"],
+            "correct": "a"
+        },
+        {
+            "text": "Which CSS property adds space outside an element's border?",
+            "options": ["padding", "margin", "border-width", "line-height"],
+            "correct": "b"
+        },
+        {
+            "text": "Which SQL clause filters individual rows before grouping?",
+            "options": ["ORDER BY", "GROUP BY", "WHERE", "HAVING"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML attribute provides a text alternative for an image?",
+            "options": ["src", "href", "width", "alt"],
+            "correct": "d"
+        },
+        {
+            "text": "Which of these Python types lets you replace an item by index?",
+            "options": ["str", "tuple", "list", "range"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Git command records staged changes as a new commit?",
+            "options": ["git add", "git push", "git diff", "git commit"],
+            "correct": "d"
+        },
+        {
+            "text": "What is the decimal value of the binary number 1010?",
+            "options": ["10", "8", "12", "14"],
+            "correct": "a"
+        },
+        {
+            "text": "Which symbol starts a single-line comment in Python?",
+            "options": ["//", "#", "--", "/*"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python built-in returns the largest item from a nonempty collection?",
+            "options": ["sorted()", "min()", "max()", "sum()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python method adds one item to the end of a list?",
+            "options": ["pop()", "extend()", "append()", "insert()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python string method removes whitespace from both ends by default?",
+            "options": ["join()", "strip()", "split()", "replace()"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python keyword defines a function?",
+            "options": ["function", "let", "def", "func"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python statement skips the rest of the current loop iteration?",
+            "options": ["pass", "continue", "return", "break"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python keyword handles a matching exception raised in a try block?",
+            "options": ["assert", "raise", "import", "except"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Python value represents the absence of a value?",
+            "options": ["None", "0", "False", "An empty tuple"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Python built-in pairs items at the same position in two iterables?",
+            "options": ["enumerate()", "sorted()", "zip()", "reversed()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python built-in pairs each item with a counter while iterating?",
+            "options": ["enumerate()", "zip()", "iter()", "filter()"],
+            "correct": "a"
+        },
+        {
+            "text": "What is the result of 17 // 5 in Python?",
+            "options": ["3", "3.4", "5", "2"],
+            "correct": "a"
+        },
+        {
+            "text": "What is the result of 17 % 5 in Python?",
+            "options": ["12", "3", "5", "2"],
+            "correct": "d"
+        },
+        {
+            "text": "What does bool(0) return in Python?",
+            "options": ["None", "False", "True", "0 as an integer"],
+            "correct": "b"
+        },
+        {
+            "text": "In an f-string, what encloses a Python expression to be evaluated?",
+            "options": ["Angle brackets", "Curly braces", "Quotation marks", "Parentheses"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python keyword creates an anonymous function expression?",
+            "options": ["yield", "class", "def", "lambda"],
+            "correct": "d"
+        },
+        {
+            "text": "What does a bare return statement return in Python?",
+            "options": ["None", "False", "An empty string", "The last evaluated expression"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Python statement is used with a context manager for a file?",
+            "options": ["while", "match", "with", "try"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python built-in returns absolute value?",
+            "options": ["round()", "abs()", "divmod()", "pow()"],
+            "correct": "b"
+        },
+        {
+            "text": "What is the result of int(\"42\") in Python?",
+            "options": ["The string 42", "A ValueError", "The integer 42", "The integer 4"],
+            "correct": "c"
+        },
+        {
+            "text": "Which method returns the key-value pairs of a Python dictionary?",
+            "options": ["values()", "clear()", "items()", "keys()"],
+            "correct": "c"
+        },
+        {
+            "text": "What is the result of list(range(3)) in Python?",
+            "options": ["A list containing 0 through 3", "A list containing 0, 1, and 2", "A list containing 1, 2, and 3", "A list containing only 3"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python keyword introduces a class definition?",
+            "options": ["object", "record", "class", "struct"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python method usually initializes a newly created instance?",
+            "options": ["__init__", "__len__", "__iter__", "__str__"],
+            "correct": "a"
+        },
+        {
+            "text": "What character begins the name of a conventional nonpublic Python attribute?",
+            "options": ["At sign", "Dollar sign", "Percent sign", "Underscore"],
+            "correct": "d"
+        },
+        {
+            "text": "What is the first parameter of a Python instance method conventionally named?",
+            "options": ["this", "cls", "super", "self"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Python decorator turns a method into a class method?",
+            "options": ["@staticmethod", "@classmethod", "@final", "@property"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python keyword produces a value from a generator and suspends the function?",
+            "options": ["continue", "return", "yield", "raise"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python collection is designed to contain unique elements?",
+            "options": ["set", "tuple", "str", "list"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Python expression creates an empty dictionary?",
+            "options": ["{}", "list()", "tuple()", "set()"],
+            "correct": "a"
+        },
+        {
+            "text": "What does a Python tuple normally prevent you from doing?",
+            "options": ["Calling len() on it", "Iterating over its items", "Reading an item by index", "Replacing an item at an index"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Python exception is raised when a list index is out of range?",
+            "options": ["IndexError", "TypeError", "AttributeError", "KeyError"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Python exception is raised when a required dictionary key is missing during direct lookup?",
+            "options": ["IndexError", "ValueError", "KeyError", "ZeroDivisionError"],
+            "correct": "c"
+        },
+        {
+            "text": "Which operator checks whether two Python variables refer to the same object?",
+            "options": ["!=", "is", "in", "=="],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python function converts a value to its string representation for display?",
+            "options": ["str()", "int()", "type()", "bool()"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Python operator checks membership in a container?",
+            "options": ["or", "and", "in", "is"],
+            "correct": "c"
+        },
+        {
+            "text": "What is the default starting value of Python's enumerate counter?",
+            "options": ["-1", "The length of the iterable", "1", "0"],
+            "correct": "d"
+        },
+        {
+            "text": "What does a Python string's split() method return with no arguments?",
+            "options": ["An integer count", "A list of words separated by whitespace", "A set of unique characters", "A single concatenated string"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Python string method combines an iterable of strings using a separator?",
+            "options": ["strip()", "lower()", "join()", "find()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Python built-in returns a new sorted list?",
+            "options": ["sorted()", "reversed()", "enumerate()", "range()"],
+            "correct": "a"
+        },
+        {
+            "text": "What does the Python list sort() method return?",
+            "options": ["None", "The number of elements", "The smallest element", "A sorted copy of the list"],
+            "correct": "a"
+        },
+        {
+            "text": "Which module in the Python standard library is used to parse JSON?",
+            "options": ["math", "time", "csv", "json"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Git command lists recent commits in the current branch history?",
+            "options": ["git log", "git remote", "git add", "git status"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Git command shows differences for tracked changes that have not been staged by default?",
+            "options": ["git diff", "git clone", "git branch", "git tag"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Git command stages changes from a file for the next commit?",
+            "options": ["git show", "git push", "git merge", "git add"],
+            "correct": "d"
+        },
+        {
+            "text": "What is the Git staging area also called?",
+            "options": ["The worktree", "The remote", "The stash", "The index"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Git command creates an empty repository in the current directory?",
+            "options": ["git fetch", "git init", "git clone", "git pull"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Git command downloads objects and updates remote-tracking references without integrating them into the current branch?",
+            "options": ["git add", "git push", "git fetch", "git merge"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Git command sends local commits to a remote repository?",
+            "options": ["git pull", "git log", "git push", "git diff"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Git command lists local branches when used without arguments?",
+            "options": ["git status", "git branch", "git remote", "git tag"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Git command integrates another branch into the current branch?",
+            "options": ["git merge", "git blame", "git stash", "git init"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Git command temporarily sets aside uncommitted changes to tracked files?",
+            "options": ["git clean", "git stash", "git commit", "git tag"],
+            "correct": "b"
+        },
+        {
+            "text": "What does .gitignore help you specify?",
+            "options": ["The repository's main branch name", "The authors allowed to commit", "The URL of every remote", "Untracked files Git should ignore"],
+            "correct": "d"
+        },
+        {
+            "text": "In Git, what usually identifies a specific commit?",
+            "options": ["The number of tracked files", "The filename of the largest file", "A commit hash", "The author's email alone"],
+            "correct": "c"
+        },
+        {
+            "text": "What is a merge conflict?",
+            "options": ["A failed connection to a remote", "A staged file with no changes", "A duplicate Git tag in a log", "Competing changes that Git cannot combine automatically"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Git command lists the configured remote names?",
+            "options": ["git reflog", "git remote", "git status", "git branch"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Git command displays a commit's details and patch when given its hash?",
+            "options": ["git init", "git switch", "git show", "git add"],
+            "correct": "c"
+        },
+        {
+            "text": "In Git, what do you typically use to label a particular release commit?",
+            "options": ["An ignore rule", "A tag", "A stash", "A worktree"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Git command records a new commit that reverses a previous commit?",
+            "options": ["git revert", "git reset", "git reflog", "git clean"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Git command annotates lines in a file with the commits that last changed them?",
+            "options": ["git branch", "git stash", "git blame", "git tag"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Git command switches the working tree to an existing branch when given its name?",
+            "options": ["git switch", "git fetch", "git blame", "git add"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Git command lists files tracked in the index by default?",
+            "options": ["git stash", "git remote", "git ls-files", "git log"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML element represents the highest-ranking heading?",
+            "options": ["h1", "header", "h6", "title"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTML element represents a paragraph?",
+            "options": ["span", "p", "div", "br"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTML element creates an ordered list?",
+            "options": ["ul", "ol", "li", "dl"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTML element represents a single item in an ordered list?",
+            "options": ["ol", "dd", "dt", "li"],
+            "correct": "d"
+        },
+        {
+            "text": "Which HTML element represents a row in a table?",
+            "options": ["tr", "thead", "td", "th"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTML element defines the title shown in a browser tab?",
+            "options": ["caption", "h1", "title", "header"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML element wraps controls used to submit user input?",
+            "options": ["section", "nav", "footer", "form"],
+            "correct": "d"
+        },
+        {
+            "text": "Which HTML element associates a caption with a form control via the for attribute?",
+            "options": ["output", "legend", "caption", "label"],
+            "correct": "d"
+        },
+        {
+            "text": "Which HTML input type allows users to toggle several independent choices?",
+            "options": ["text", "radio", "checkbox", "range"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML attribute gives a form control its field name in submitted data?",
+            "options": ["style", "name", "class", "id"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTML element contains metadata such as the page title?",
+            "options": ["main", "head", "article", "body"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTML element denotes the main content of a document?",
+            "options": ["nav", "aside", "main", "footer"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML element embeds JavaScript code or references an external script?",
+            "options": ["link", "style", "script", "meta"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML element is commonly used to link an external stylesheet?",
+            "options": ["style", "source", "link", "script"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML element represents strong importance?",
+            "options": ["sub", "small", "strong", "mark"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTML element marks a block quotation?",
+            "options": ["code", "blockquote", "pre", "span"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTML element displays a line break without opening a new paragraph?",
+            "options": ["p", "div", "hr", "br"],
+            "correct": "d"
+        },
+        {
+            "text": "Which HTML element embeds a playable video in a document?",
+            "options": ["canvas", "svg", "picture", "video"],
+            "correct": "d"
+        },
+        {
+            "text": "What is the usual filename extension for a standalone HTML document?",
+            "options": [".sql", ".html", ".js", ".css"],
+            "correct": "b"
+        },
+        {
+            "text": "What is the main purpose of the HTML lang attribute on the root element?",
+            "options": ["To assign a page title", "To declare the document's language", "To set the character encoding", "To choose a stylesheet"],
+            "correct": "b"
+        },
+        {
+            "text": "Which CSS selector prefix targets a class name?",
+            "options": ["A hash sign", "A colon", "A dot", "An asterisk"],
+            "correct": "c"
+        },
+        {
+            "text": "Which CSS selector prefix targets an element by ID?",
+            "options": ["A comma", "A dot", "A hash sign", "A plus sign"],
+            "correct": "c"
+        },
+        {
+            "text": "Which CSS property sets the size of text?",
+            "options": ["font-family", "text-align", "font-size", "font-weight"],
+            "correct": "c"
+        },
+        {
+            "text": "Which CSS property controls whether text is displayed in a heavier font weight?",
+            "options": ["line-height", "text-transform", "font-style", "font-weight"],
+            "correct": "d"
+        },
+        {
+            "text": "Which CSS property adds space between content and its border?",
+            "options": ["margin", "outline", "gap", "padding"],
+            "correct": "d"
+        },
+        {
+            "text": "Which CSS declaration makes an element a flex container?",
+            "options": ["position: flex", "flex: display", "float: flex", "display: flex"],
+            "correct": "d"
+        },
+        {
+            "text": "In a flex container, which CSS property sets the main axis direction?",
+            "options": ["justify-content", "align-items", "flex-wrap", "flex-direction"],
+            "correct": "d"
+        },
+        {
+            "text": "Which CSS property sets spacing between adjacent grid items?",
+            "options": ["text-indent", "gap", "outline-width", "margin-collapse"],
+            "correct": "b"
+        },
+        {
+            "text": "Which CSS at-rule applies styles conditionally based on the viewport width?",
+            "options": ["@font-face", "@media", "@import", "@keyframes"],
+            "correct": "b"
+        },
+        {
+            "text": "Which CSS unit represents one percent of the viewport width?",
+            "options": ["vh", "rem", "em", "vw"],
+            "correct": "d"
+        },
+        {
+            "text": "Which CSS unit is relative to the root element's font size?",
+            "options": ["vh", "vw", "px", "rem"],
+            "correct": "d"
+        },
+        {
+            "text": "Which CSS pseudo-class applies when the pointer is over an element?",
+            "options": [":active", ":hover", ":checked", ":visited"],
+            "correct": "b"
+        },
+        {
+            "text": "Which CSS pseudo-class matches an input that has keyboard focus?",
+            "options": [":disabled", ":empty", ":focus", ":visited"],
+            "correct": "c"
+        },
+        {
+            "text": "Which CSS property sets the transparency of an entire element including its contents?",
+            "options": ["overflow", "display", "opacity", "visibility"],
+            "correct": "c"
+        },
+        {
+            "text": "Which CSS property controls whether overflowing content is clipped or scrollable?",
+            "options": ["overflow", "position", "outline", "transform"],
+            "correct": "a"
+        },
+        {
+            "text": "Which CSS property rounds the corners of a box?",
+            "options": ["border-radius", "outline-offset", "box-shadow", "border-style"],
+            "correct": "a"
+        },
+        {
+            "text": "Which CSS declaration removes an element from normal layout and hides it?",
+            "options": ["visibility: hidden", "display: none", "position: static", "opacity: 0"],
+            "correct": "b"
+        },
+        {
+            "text": "In CSS, which value of box-sizing includes padding and border in a declared width?",
+            "options": ["inherit", "border-box", "content-box", "auto"],
+            "correct": "b"
+        },
+        {
+            "text": "Which CSS property sets a solid background color specifically?",
+            "options": ["font-color", "background-color", "fill-opacity", "border-color"],
+            "correct": "b"
+        },
+        {
+            "text": "Which CSS property selects a typeface or list of fallback typefaces?",
+            "options": ["font-variant", "word-spacing", "font-weight", "font-family"],
+            "correct": "d"
+        },
+        {
+            "text": "Which HTTP method usually retrieves a representation of a resource?",
+            "options": ["GET", "DELETE", "PATCH", "POST"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTTP method requests the same headers as GET without returning the response body?",
+            "options": ["CONNECT", "PUT", "HEAD", "POST"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTTP method is commonly used to submit form data for server-side processing?",
+            "options": ["HEAD", "TRACE", "OPTIONS", "POST"],
+            "correct": "d"
+        },
+        {
+            "text": "Which HTTP method requests removal of the targeted resource?",
+            "options": ["DELETE", "HEAD", "OPTIONS", "GET"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTTP status code means OK?",
+            "options": ["200", "503", "301", "404"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTTP status code means Created?",
+            "options": ["204", "302", "201", "409"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTTP status code means Moved Permanently?",
+            "options": ["301", "400", "201", "500"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTTP status code means Bad Request?",
+            "options": ["307", "400", "503", "200"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTTP status code means Internal Server Error?",
+            "options": ["404", "500", "403", "301"],
+            "correct": "b"
+        },
+        {
+            "text": "Which HTTP header identifies the media type of the message body?",
+            "options": ["Content-Length", "Location", "Content-Type", "Date"],
+            "correct": "c"
+        },
+        {
+            "text": "Which HTTP header lets a client tell a server which media types it can accept?",
+            "options": ["Accept", "Server", "Location", "Set-Cookie"],
+            "correct": "a"
+        },
+        {
+            "text": "Which HTTP response header instructs the browser to store a cookie?",
+            "options": ["Accept", "Set-Cookie", "Host", "User-Agent"],
+            "correct": "b"
+        },
+        {
+            "text": "What does HTTPS use to protect the connection in transit?",
+            "options": ["TLS", "HTML", "SMTP", "SQL"],
+            "correct": "a"
+        },
+        {
+            "text": "In a URL, which character introduces the query string?",
+            "options": ["#", "?", "/", ":"],
+            "correct": "b"
+        },
+        {
+            "text": "In a URL, which character introduces the fragment identifier?",
+            "options": ["#", "/", "?", "&"],
+            "correct": "a"
+        },
+        {
+            "text": "Which protocol is typically used to send email between mail servers?",
+            "options": ["DNS", "SMTP", "FTP", "IMAP"],
+            "correct": "b"
+        },
+        {
+            "text": "Which protocol lets a mail client read and manage messages on a server?",
+            "options": ["HTTP", "SMTP", "DHCP", "IMAP"],
+            "correct": "d"
+        },
+        {
+            "text": "Which protocol assigns IP addresses to clients automatically on many networks?",
+            "options": ["SMTP", "DNS", "SSH", "DHCP"],
+            "correct": "d"
+        },
+        {
+            "text": "Which network device normally forwards packets between different IP networks?",
+            "options": ["Patch panel", "Repeater", "Wireless antenna", "Router"],
+            "correct": "d"
+        },
+        {
+            "text": "Which transport protocol provides a reliable, ordered stream of bytes?",
+            "options": ["ARP", "TCP", "UDP", "ICMP"],
+            "correct": "b"
+        },
+        {
+            "text": "Which SQL statement adds rows to an existing table?",
+            "options": ["INSERT", "UPDATE", "SELECT", "DROP"],
+            "correct": "a"
+        },
+        {
+            "text": "Which SQL statement changes values in existing rows?",
+            "options": ["GRANT", "INSERT", "CREATE", "UPDATE"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL statement removes selected rows from a table?",
+            "options": ["INSERT", "CREATE", "DELETE", "SELECT"],
+            "correct": "c"
+        },
+        {
+            "text": "Which SQL statement defines a new table?",
+            "options": ["CREATE INDEX", "DROP TABLE", "SELECT", "CREATE TABLE"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL clause sorts the query results?",
+            "options": ["ORDER BY", "WHERE", "HAVING", "GROUP BY"],
+            "correct": "a"
+        },
+        {
+            "text": "Which SQL keyword requests unique result rows in a SELECT query?",
+            "options": ["NULL", "PRIMARY", "DISTINCT", "DEFAULT"],
+            "correct": "c"
+        },
+        {
+            "text": "Which SQL aggregate function counts all rows in a group when passed an asterisk?",
+            "options": ["SUM", "MIN", "AVG", "COUNT"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL aggregate function computes the arithmetic mean of non-null values?",
+            "options": ["SUM", "MAX", "COUNT", "AVG"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL aggregate function returns the lowest non-null value?",
+            "options": ["SUM", "AVG", "MAX", "MIN"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL clause puts rows with the same grouping values into groups?",
+            "options": ["ORDER BY", "DISTINCT", "GROUP BY", "UNION"],
+            "correct": "c"
+        },
+        {
+            "text": "Which SQL clause filters groups after grouping?",
+            "options": ["WHERE", "FROM", "JOIN", "HAVING"],
+            "correct": "d"
+        },
+        {
+            "text": "Which kind of SQL join returns only rows with matches on both sides?",
+            "options": ["FULL OUTER JOIN", "LEFT JOIN", "INNER JOIN", "RIGHT JOIN"],
+            "correct": "c"
+        },
+        {
+            "text": "Which kind of SQL join retains every row from the left table even when no right-side match exists?",
+            "options": ["RIGHT JOIN", "LEFT JOIN", "CROSS JOIN", "INNER JOIN"],
+            "correct": "b"
+        },
+        {
+            "text": "Which SQL constraint identifies each table row uniquely and disallows nulls in the key?",
+            "options": ["CHECK", "FOREIGN KEY", "DEFAULT", "PRIMARY KEY"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL constraint links a column or set of columns to a referenced key?",
+            "options": ["NOT NULL", "DEFAULT", "FOREIGN KEY", "CHECK"],
+            "correct": "c"
+        },
+        {
+            "text": "Which SQL condition tests whether a value is missing?",
+            "options": ["LIKE NULL", "= NULL", "IS NULL", "> NULL"],
+            "correct": "c"
+        },
+        {
+            "text": "Which SQL operator tests whether a value matches any value in a given list?",
+            "options": ["BETWEEN", "IS NULL", "LIKE", "IN"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL keyword combines query results and removes duplicate rows by default?",
+            "options": ["UNION", "UNION ALL", "GROUP BY", "JOIN"],
+            "correct": "a"
+        },
+        {
+            "text": "Which SQL command normally discards the uncommitted changes of the current transaction?",
+            "options": ["SAVEPOINT", "GRANT", "COMMIT", "ROLLBACK"],
+            "correct": "d"
+        },
+        {
+            "text": "Which SQL command marks the successful completion of a transaction?",
+            "options": ["ROLLBACK", "COMMIT", "BEGIN", "SELECT"],
+            "correct": "b"
+        },
+        {
+            "text": "Which JavaScript keyword declares a block-scoped variable that can be reassigned?",
+            "options": ["import", "let", "function", "const"],
+            "correct": "b"
+        },
+        {
+            "text": "Which JavaScript keyword declares a binding that cannot be reassigned?",
+            "options": ["const", "let", "var", "new"],
+            "correct": "a"
+        },
+        {
+            "text": "Which JavaScript operator compares two values without type conversion?",
+            "options": ["===", "!==", "==", "="],
+            "correct": "a"
+        },
+        {
+            "text": "What string does typeof 42 return in JavaScript?",
+            "options": ["object", "integer", "string", "number"],
+            "correct": "d"
+        },
+        {
+            "text": "What string does typeof true return in JavaScript?",
+            "options": ["string", "number", "boolean", "object"],
+            "correct": "c"
+        },
+        {
+            "text": "Which JavaScript method tests whether a value is an array?",
+            "options": ["Array.isArray()", "Object.keys()", "Number.isNaN()", "Array.from()"],
+            "correct": "a"
+        },
+        {
+            "text": "Which JavaScript array method adds an item to the end and returns the new length?",
+            "options": ["shift()", "slice()", "push()", "pop()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which JavaScript array method removes and returns the last item?",
+            "options": ["push()", "shift()", "pop()", "unshift()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which JavaScript array method creates a new array from the elements that pass a test?",
+            "options": ["filter()", "map()", "sort()", "push()"],
+            "correct": "a"
+        },
+        {
+            "text": "Which JavaScript array method creates a new array by applying a callback to each element?",
+            "options": ["includes()", "map()", "join()", "filter()"],
+            "correct": "b"
+        },
+        {
+            "text": "Which JavaScript array method returns the first element that passes a test?",
+            "options": ["filter()", "every()", "find()", "reverse()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which JavaScript array method returns true if at least one element passes a test?",
+            "options": ["some()", "map()", "every()", "slice()"],
+            "correct": "a"
+        },
+        {
+            "text": "Which JavaScript function converts a JSON string into a JavaScript value?",
+            "options": ["String()", "JSON.parse()", "JSON.stringify()", "Object.keys()"],
+            "correct": "b"
+        },
+        {
+            "text": "Which JavaScript function converts a serializable value into JSON text?",
+            "options": ["Object.values()", "JSON.parse()", "Array.from()", "JSON.stringify()"],
+            "correct": "d"
+        },
+        {
+            "text": "Which JavaScript characters delimit a template literal?",
+            "options": ["Curly braces", "Single quotes", "Angle brackets", "Backticks"],
+            "correct": "d"
+        },
+        {
+            "text": "In a browser, which JavaScript method returns the first element matching a CSS selector?",
+            "options": ["document.createElement()", "document.querySelector()", "document.getElementById()", "document.querySelectorAll()"],
+            "correct": "b"
+        },
+        {
+            "text": "Which browser API method registers a callback for an event such as click?",
+            "options": ["dispatchEvent()", "preventDefault()", "addEventListener()", "stopPropagation()"],
+            "correct": "c"
+        },
+        {
+            "text": "Which JavaScript object represents the eventual completion or failure of an asynchronous operation?",
+            "options": ["RegExp", "Map", "Promise", "Set"],
+            "correct": "c"
+        },
+        {
+            "text": "Which JavaScript keyword suspends an async function until a promise settles?",
+            "options": ["await", "throw", "switch", "break"],
+            "correct": "a"
+        },
+        {
+            "text": "Which JavaScript loop iterates over the values of an iterable?",
+            "options": ["switch", "for...of", "while...of", "for...in"],
+            "correct": "b"
+        },
+        {
+            "text": "Which data structure removes the most recently added item first?",
+            "options": ["Hash table", "Min-heap", "Queue", "Stack"],
+            "correct": "d"
+        },
+        {
+            "text": "Which data structure stores key-value pairs and uses a hash function to choose where to look for a key?",
+            "options": ["Binary heap", "Hash table", "Stack", "Linked list"],
+            "correct": "b"
+        },
+        {
+            "text": "Which tree structure allows each node to have at most two children?",
+            "options": ["Ternary tree", "General tree", "Trie", "Binary tree"],
+            "correct": "d"
+        },
+        {
+            "text": "In a rooted tree, what is a node with no children called?",
+            "options": ["Parent", "Branch", "Leaf", "Root edge"],
+            "correct": "c"
+        },
+        {
+            "text": "What are the connections between nodes in a graph called?",
+            "options": ["Vertices", "Indices", "Edges", "Keys"],
+            "correct": "c"
+        },
+        {
+            "text": "What makes a graph directed?",
+            "options": ["Its vertices have no neighbors", "It has exactly two vertices", "Every edge has the same weight", "Its edges have directions"],
+            "correct": "d"
+        },
+        {
+            "text": "Which collection is commonly used to hold nodes waiting to be visited in breadth-first search?",
+            "options": ["Dictionary", "Queue", "Sorted array", "Stack"],
+            "correct": "b"
+        },
+        {
+            "text": "Which traversal explores a path as far as possible before backtracking?",
+            "options": ["Breadth-first search", "Linear search", "Binary search", "Depth-first search"],
+            "correct": "d"
+        },
+        {
+            "text": "What property does an array need before ordinary binary search can be used reliably?",
+            "options": ["It must be sorted", "It must contain every integer", "It must contain only positive numbers", "It must have an even length"],
+            "correct": "a"
+        },
+        {
+            "text": "What is the tight worst-case time bound for a linear search through n unsorted elements?",
+            "options": ["O(n)", "O(1)", "O(n squared)", "O(log n)"],
+            "correct": "a"
+        },
+        {
+            "text": "If an algorithm doubles its number of operations when its input length doubles, which growth does that describe?",
+            "options": ["Constant", "Linear", "Cubic", "Quadratic"],
+            "correct": "b"
+        },
+        {
+            "text": "What is a function doing when it calls itself?",
+            "options": ["Sorting", "Recursing", "Caching", "Compiling"],
+            "correct": "b"
+        },
+        {
+            "text": "What is the purpose of a base case in a recursive function?",
+            "options": ["To reserve memory for a file", "To rename the function", "To stop recursion when a condition is met", "To increase the number of recursive calls"],
+            "correct": "c"
+        },
+        {
+            "text": "Which sorting algorithm repeatedly compares and swaps adjacent out-of-order elements?",
+            "options": ["Bubble sort", "Selection sort", "Merge sort", "Counting sort"],
+            "correct": "a"
+        },
+        {
+            "text": "Which sorting algorithm splits a collection, sorts the parts, and merges them?",
+            "options": ["Merge sort", "Bubble sort", "Counting sort", "Selection sort"],
+            "correct": "a"
+        },
+        {
+            "text": "Which sorting algorithm repeatedly selects the smallest remaining element for the next position?",
+            "options": ["Selection sort", "Merge sort", "Counting sort", "Bubble sort"],
+            "correct": "a"
+        },
+        {
+            "text": "What does it mean for a sort to be stable?",
+            "options": ["Items with equal keys are removed", "Items with equal keys keep their original relative order", "The algorithm sorts only integers", "The algorithm never uses extra memory"],
+            "correct": "b"
+        },
+        {
+            "text": "What does a unit test typically check?",
+            "options": ["A small, focused piece of behavior", "The total number of source files", "The entire deployed system only", "The network speed at the office"],
+            "correct": "a"
+        },
+        {
+            "text": "What does a regression test aim to catch?",
+            "options": ["A missing project logo", "A previously fixed bug returning", "A slow keyboard", "The availability of a new feature in another product"],
+            "correct": "b"
+        },
+        {
+            "text": "What is a breakpoint used for in a debugger?",
+            "options": ["To permanently stop a process from starting", "To format a code block", "To erase a source file", "To pause execution at a chosen point"],
+            "correct": "d"
+        },
+        {
+            "text": "Which part of a computer executes general-purpose program instructions?",
+            "options": ["CPU", "SSD", "Network card", "RAM"],
+            "correct": "a"
+        },
+        {
+            "text": "Which type of memory typically loses its contents when the computer loses power?",
+            "options": ["RAM", "SSD storage", "Optical disc storage", "Flash storage"],
+            "correct": "a"
+        },
+        {
+            "text": "Which storage device has no moving parts in normal operation?",
+            "options": ["SSD", "Optical disc drive", "Hard disk drive", "Tape drive"],
+            "correct": "a"
+        },
+        {
+            "text": "What does a file extension usually indicate?",
+            "options": ["The number of bytes in the file", "The creation date", "The file's format or intended type", "The file owner's password"],
+            "correct": "c"
+        },
+        {
+            "text": "Which Linux shell command prints the current working directory?",
+            "options": ["pwd", "ls", "mkdir", "touch"],
+            "correct": "a"
+        },
+        {
+            "text": "Which Linux shell command changes the current working directory?",
+            "options": ["cat", "cd", "mv", "cp"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Linux command creates a new directory?",
+            "options": ["wc", "mkdir", "head", "pwd"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Linux command copies files?",
+            "options": ["date", "ls", "mv", "cp"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Linux command moves or renames a file?",
+            "options": ["pwd", "head", "cp", "mv"],
+            "correct": "d"
+        },
+        {
+            "text": "Which Linux command displays the first lines of a text file by default?",
+            "options": ["sort", "head", "touch", "tail"],
+            "correct": "b"
+        },
+        {
+            "text": "Which Linux command displays the last lines of a text file by default?",
+            "options": ["pwd", "mkdir", "head", "tail"],
+            "correct": "d"
+        },
+        {
+            "text": "What is standard output commonly called on the command line?",
+            "options": ["stdin", "exit status", "stdout", "stderr"],
+            "correct": "c"
+        },
+        {
+            "text": "What stream does a program commonly use to report error messages separately from normal output?",
+            "options": ["working directory", "stderr", "stdout", "stdin"],
+            "correct": "b"
+        },
+        {
+            "text": "What does a pipe do in a shell command?",
+            "options": ["Connects one command's standard output to the next command's standard input", "Sets the current directory", "Copies all files to the parent directory", "Runs the same command twice"],
+            "correct": "a"
+        },
+        {
+            "text": "How many bits are in one byte?",
+            "options": ["8", "4", "16", "32"],
+            "correct": "a"
+        },
+        {
+            "text": "How many distinct values can be represented by four bits?",
+            "options": ["16", "8", "32", "4"],
+            "correct": "a"
+        },
+        {
+            "text": "Which decimal value does the hexadecimal digit F represent?",
+            "options": ["15", "10", "14", "16"],
+            "correct": "a"
+        },
+        {
+            "text": "How many bytes does UTF-8 use for an ASCII letter such as A?",
+            "options": ["3", "4", "2", "1"],
+            "correct": "d"
+        },
+        {
+            "text": "Which file format commonly stores tabular data as comma-separated fields?",
+            "options": ["PDF", "PNG", "CSV", "MP3"],
+            "correct": "c"
+        },
+        {
+            "text": "Which image format uses lossless compression and supports an alpha channel?",
+            "options": ["CSV", "MP3", "Baseline JPEG", "PNG"],
+            "correct": "d"
+        }
+]
