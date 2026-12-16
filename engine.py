@@ -14,9 +14,15 @@ class Question:
     def options(self):
         return self._options
     def is_correct(self, answer):
-        return answer.strip().upper() == self._correct
+        try:
+            return answer.strip().upper() == self._correct
+        except AttributeError:
+            return False
     def create_text(self):
-        return self._options["ABCD".index(self._correct)]
+        try:
+            return self._options["ABCD".index(self._correct)]
+        except (ValueError, IndexError) as e:
+            raise ValueError(f"Invalid correct option '{self._correct}'.") from e
 ROUNDS = 3
 TIME_LIMIT = 30
 BONUS = 3
@@ -46,7 +52,10 @@ class Match:
     def answer_of(self, player):
         if player not in self._players:
             raise ValueError(f"{player} is not a valid player.")
-        return self._answers[player]
+        try:
+            return self._answers[player]
+        except KeyError as e:
+            raise ValueError(f"{player} has not submitted an answer yet.") from e
     def start_round(self):
         if self._round >= ROUNDS:
             raise ValueError("All rounds have been played.")
@@ -69,7 +78,10 @@ class Match:
         results = {}
         correct_players = []
         for player in self._players:
-            choice, elapsed = self._answers[player]
+            try:
+                choice, elapsed = self._answers[player]
+            except KeyError as e:
+                raise ValueError(f"Missing answer for player '{player}'.") from e
             if elapsed > TIME_LIMIT:
                 results[player] = RoundResult("too_late", 0)
             elif question.is_correct(choice):

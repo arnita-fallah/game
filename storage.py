@@ -9,21 +9,31 @@ LEADERBOARD_PATH = Path(__file__).resolve().with_name("leaderboard.json")
 
 class QuestionBank:
     def __init__(self,path=QUESTION_PATH):
-        with open(path,encoding="utf-8") as f:
-            raw=json.load(f)
+        try:
+            with open(path,encoding="utf-8") as f:
+                raw=json.load(f)
+        except FileNotFoundError as e:
+            raise FileNotFoundError(f"Question file not found: {path}") from e
+        except json.JSONDecodeError as e:
+            raise ValueError(f"Invalid JSON in question file '{path}': {e}") from e
+        except OSError as e:
+            raise OSError(f"Could not read question file '{path}': {e}") from e
         self._questions=[]
-        for item in raw:
-            if "text" in item:
-                text_key, options_key, answer_key = "text", "options", "correct"
-            else:
-                text_key, options_key, answer_key = "question", "choices", "answer"
-            self._questions.append(
-                Question(
-                    item[text_key],
-                    item[options_key],
-                    item[answer_key].strip().upper()
+        for index, item in enumerate(raw):
+            try:
+                if "text" in item:
+                    text_key, options_key, answer_key = "text", "options", "correct"
+                else:
+                    text_key, options_key, answer_key = "question", "choices", "answer"
+                self._questions.append(
+                    Question(
+                        item[text_key],
+                        item[options_key],
+                        item[answer_key].strip().upper()
+                    )
                 )
-            )
+            except (KeyError, TypeError, AttributeError) as e:
+                raise ValueError(f"Invalid question format at index {index}: {e}") from e
     def count(self):
         return len(self._questions)
     def pick (self,n=ROUNDS):
@@ -38,7 +48,12 @@ class Leaderboard:
             content = self._path.read_text(encoding="utf-8")
         except FileNotFoundError:
             content = ""
-        self._data = json.loads(content) if content.strip() else {}
+        except OSError as e:
+            raise OSError(f"Could not read leaderboard file '{self._path}': {e}") from e
+        try:
+            self._data = json.loads(content) if content.strip() else {}
+        except json.JSONDecodeError as e:
+            raise ValueError(f"Invalid JSON in leaderboard file '{self._path}': {e}") from e
 
     def is_empty(self):
         return not self._data

@@ -1,16 +1,27 @@
 from re import match
+from unicodedata import name
 from rich.console import Console
 from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 from time import perf_counter
-import game_log
+from game_log import game_log
 from engine import Question, Match, ROUNDS, TIME_LIMIT, BONUS, SCORE
 from storage import Leaderboard, QuestionBank
+import traceback
 
+
+game_log.start()
+logger = game_log.get()
 
 console = Console()
-questions = QuestionBank()
+try:
+    questions = QuestionBank()
+except Exception as e:
+    tb = traceback.extract_tb(e.__traceback__)[-1]
+    logger.exception(f"Error loading question bank at {tb.filename}:{tb.lineno}: {e}")
+    console.print(f"Error loading question bank: {e}", style="red on white")
+    exit(1)
 
 def show_menu():
     while True:
@@ -201,41 +212,84 @@ def show_final_results(match):
                 f"[bold green]Winner: {winner}[/bold green]"
             )
         )
-game_log.start()
-
 console.print("[bold cyan]Welcome to the Quiz Game![/bold cyan]\n")
-name1 = input("Enter name for Player 1: ").strip()
-name2 = input("Enter name for Player 2: ").strip()
-match = Match([name1, name2], questions.pick(5))
-game_log.match_started(name1, name2, ROUNDS)
-while not match.is_over():
-    question = match.start_round()
-    game_log.round_started(match.rounds, question.text)
-    for player in match.players:
-        hand_over(player)
-        choice, elapsed = ask(player, question, match.rounds)
-        match.submit(player, choice, elapsed)
-    results = match.results_round()
-    game_log.round_finished(match, results)
-    show_round_results(match, results, question)
 
-winner = match.winner()
-score1 = match.score_of(name1)
-score2 = match.score_of(name2)
-game_log.match_finished(name1, score1, name2, score2, winner)
-show_final_results(match)
+def get_player_names():
+    name1 = input("Enter name for Player 1: ").strip()
+    name2 = input("Enter name for Player 2: ").strip()
+    if name1 != name2 and name1 and name2:
+        return name1, name2
+    else:
+        game_log.get().error("Player names must be different and cannot be empty!")
+        console.print("[bold red]Player names must be different and cannot be empty![/bold red]")
+        return get_player_names()
 
-leaderboard = Leaderboard()
-leaderboard.record(winner, name1, name2, score1, score2)
-game_log.leaderboard_updated()
+try:
+    name1, name2 = get_player_names()
+    match = Match([name1, name2], questions.pick(5))
+    logger.info("Match started: %r vs %r (%d rounds)", name1, name2, ROUNDS)
+    while not match.is_over():
+        question = match.start_round()
+        logger.info("Round %d started: %r", match.rounds, question.text)
+        for player in match.players:
+            hand_over(player)
+            choice, elapsed = ask(player, question, match.rounds)
+            match.submit(player, choice, elapsed)
+        results = match.results_round()
+        for player, result in results.items():
+            choice, elapsed = match.answer_of(player)
+            logger.info(
+                "Round %d | player=%r | choice=%r | status=%s | time=%.2fs | score=+%d | total=%d",
+                match.rounds,
+                player,
+                choice,
+                result.status,
+                elapsed,
+                result.score,
+                match.score_of(player),
+            )
+        show_round_results(match, results, question)
 
-table = Table(title="LEADERBOARD")
-table.add_column("Player", style="cyan")
-table.add_column("Total Score", justify="right")
-table.add_column("Wins", justify="right")
-table.add_column("Draws", justify="right")
-for player, totals in leaderboard.top():
-    table.add_row(
-        Text(player), str(totals["score"]), str(totals["wins"]), str(totals["draws"])
-    )
-console.print(table)
+    winner = match.winner()
+    score1 = match.score_of(name1)
+    score2 = match.score_of(name2)
+    logger.info("Final scores: %r=%d, %r=%d", name1, score1, name2, score2)
+    if winner is None:
+        logger.info("Match finished: draw")
+    else:
+        logger.info("Match finished: winner=%r", winner)
+    show_final_results(match)
+except (KeyboardInterrupt, EOFError):
+    logger.info("Game interrupted by user")
+    console.print("\n[bold yellow]Game cancelled. Goodbye![/bold yellow]")
+    exit(0)
+except ValueError as e:
+    tb = traceback.extract_tb(e.__traceback__)[-1]
+    logger.exception(f"Match error at {tb.filename}:{tb.lineno}: {e}")
+    console.print(f"[bold red]Error: {e}[/bold red]")
+    exit(1)
+except Exception as e:
+    tb = traceback.extract_tb(e.__traceback__)[-1]
+    logger.exception(f"Unexpected error during match at {tb.filename}:{tb.lineno}: {e}")
+    console.print(f"[bold red]Unexpected error: {e}[/bold red]")
+    exit(1)
+
+try:
+    leaderboard = Leaderboard()
+    leaderboard.record(winner, name1, name2, score1, score2)
+    logger.info("Leaderboard updated")
+
+    table = Table(title="LEADERBOARD")
+    table.add_column("Player", style="cyan")
+    table.add_column("Total Score", justify="right")
+    table.add_column("Wins", justify="right")
+    table.add_column("Draws", justify="right")
+    for player, totals in leaderboard.top():
+        table.add_row(
+            Text(player), str(totals["score"]), str(totals["wins"]), str(totals["draws"])
+        )
+    console.print(table)
+except (OSError, ValueError, KeyError) as e:
+    tb = traceback.extract_tb(e.__traceback__)[-1]
+    logger.exception(f"Error updating leaderboard at {tb.filename}:{tb.lineno}: {e}")
+    console.print(f"[bold red]Could not load or save leaderboard: {e}[/bold red]")
